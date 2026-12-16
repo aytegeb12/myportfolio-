@@ -29,13 +29,13 @@ body{
     top: 40px; 
 }
 .main-content{
-   /* height: 90vh; , by commenting this the height will not be fixed*/ 
+   
     background-color: #2a2a2a;
     border-radius: 16px;
     border: 1px solid #3a3a3a; 
     padding: 40px;
 }
-/* profile section*/
+
 .profile img{
     height: 120px;
     width: 120px;
@@ -61,8 +61,8 @@ body{
 .profile{
     text-align: center;
 }
-/* Contact section*/
-.contact{/*this will draw a border*/
+
+.contact{
     margin: 30px;
     border-top: 2px solid #3a3a3a;
     padding-top: 20px;
@@ -79,7 +79,7 @@ body{
 .email , .phone , .location{
     margin-bottom: 15px;
 }
-/*Social media*/
+
 .social{
     margin-top: 30px;
     border-top: 2px solid #3a3a3a;
@@ -90,14 +90,13 @@ body{
     height:24px ;
     width: 24px;
     margin-left: 5px ;
-    filter: grayscale(1) invert(0.7);/*this will apply filter over the icon */
+    filter: grayscale(1) invert(0.7);
     transition: filter 0.3s ease;
 }
 .social img:hover{
-    filter: grayscale(0) invert(0);/*this will remove the filter when you hover*/
+    filter: grayscale(0) invert(0);
 }
-/*Main content*/
-/*Navigation*/
+
 .navigation{
     border-bottom: 2px solid #3a3a3a;
     margin-bottom: 20px;
@@ -118,27 +117,27 @@ nav a{
 .Active,nav a:hover{
     color: #ffbf00;
 }
-/*About me section*/
-.heading{/*this is for about me heading*/
+
+.heading{
     color: #e0e0e0;
     font-size: 2rem;
     margin-bottom: 15px;
 }
-.line{/*yellow line under about me */
+.line{
     width: 60px;
     height: 5px;
     background-color: #ffbf00;
     margin-bottom: 15px;
 }
-.content{/*this will align the about me content*/
+.content{
     text-align: justify;
     color: #a0a0a0;
 }
 #about{
     margin-bottom: 40px;
 }
-/*Skills section*/
-.grid-container{ /*this will create sections*/
+
+.grid-container{
     display: grid;
     grid-template-columns:repeat(auto-fit ,minmax(120px,1fr)) ;/*this is for responsive website different layout for different screens*/
     gap: 30px;
@@ -148,7 +147,7 @@ nav a{
     width: 48px;
     filter: invert(75%) sepia(50%) saturate(1000%) hue-rotate(350deg) brightness(110%) contrast(101%);
 }
-.item{/*this will create boxes*/
+.item{
     padding: 20px;
     border:2px solid #3a3a3a;
     border-radius: 10px;
@@ -157,15 +156,15 @@ nav a{
     margin-top: 20px;
     transition: transform 0.3s ease ,boxshadow 0.3s ease;
 }
-.item h3{/*text under icons*/
+.item h3{
     font-size: 1rem;
     font-weight: 500;
 }
-.item:hover{/*this will hover*/
+.item:hover{
     transform: scale(1.1);
     box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);/*a for opacity control*/
 }
-/*education section*/
+
 #education{
     margin-top: 30px;
 }
@@ -173,9 +172,7 @@ nav a{
     position: relative;
     margin-top: 20px;
 }
-/*.edtech{
-    padding-left: 20px;, if we will not remove this then the dot will appear on text
-}*/
+
 .year{
     font-size: 0.9rem;
     color:#a0a0a0;
@@ -200,7 +197,7 @@ nav a{
     position: relative;
     padding-left: 25px;
 }
-.goal{/*This will be the yellow dot*/
+.goal{
  height: 15px;
  width: 15px;
  border-radius: 50%;
@@ -208,17 +205,17 @@ nav a{
  position: absolute;
  top: 5px;
  left: 0px;
- z-index: 5;/*this is to make the dot above the line*/
+ z-index: 5;
 }
-.liner{/*this will */
+.liner{
     position: absolute;
-    width: 2px;/*now go to edtech(parent)*/
+    width: 2px;
     top: 0px;
     bottom: 0px; 
     left: 5px;
     border: 2px solid #3a3a3a;
 }
-/*Portfolio*/
+
 .project-container{
     margin-top: 30px;
     display: grid;
@@ -230,30 +227,30 @@ nav a{
     border-radius: 12px;
     border: 1px solid #3a3a3a;
     overflow: hidden;
-    transition: transform 0.5s ease , box-shadow 0.5s ease;/*used for hover*/
+    transition: transform 0.5s ease , box-shadow 0.5s ease;
 }
 .project:hover{
-    transform:translateY(-10px) ;/*this will hover box upwards*/
-    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);/*for shadow*/
+    transform:translateY(-10px) ;/
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.3);
 
 }
 .project img{
     height: 180px;
     width: 100%;
-    object-fit: cover;/*zoom outs the picture*/
+    object-fit: cover;
 }
-.card{/*content inside card*/
+.card{
     padding: 20px;
 }
 .card h3{
     color: #e0e0e0;
 }
-.card p{ /*paragraph card*/
+.card p{ 
     color: #a0a0a0;
     line-height: 1.6;
     margin-bottom: 15px;
 }
-.card span{/*this is for html and css*/
+.card span{
     background-color: rgba(255,191,0,0.1);
     color: #ffbf00;
     padding: 4px 8px;
@@ -262,57 +259,55 @@ nav a{
     margin-right: 5px;
 }
 
-/*responsive website*/
 
-@media(max-width:1024px){/*for tabs*/
-    .main-container{/*reduce spacing btw sidebar and content*/
+    .main-container{
         grid-template-columns: 300px 1fr;
         gap: 30px;
         padding: 20px;
     }
-    .sidebar{/*sidebar smaller*/
+    .sidebar{
         padding: 30px;
     }
-    .project-container{/*card one below other*/
+    .project-container{
         grid-template-columns: 1fr;
     }
 
 
 }/*mobiles*/
 @media(max-width:768px){
-    .main-container{/*two coloumn into single coloumn*/
+    .main-container{
         grid-template-columns: 1fr;
         gap: 20px;
         padding: 15px;
     }
-    .sidebar{/*no sticky sidebar*/
+    .sidebar{
         position: static;
         height: auto;
         width: 100%;
     }
-    .main-content{/*reduces padding*/
+    .main-content{
         padding: 25px;
     }
-    nav{/*nav to next line*/
+    nav{
         justify-content: center;
         flex-wrap: wrap;
         gap: 15px;
     }
-    .project-container{/*single container project*/
+    .project-container{
         grid-template-columns: 1fr;
     }
-    .grid-container{/*skills 2 colomns instead of 5*/
+    .grid-container{
         grid-template-columns: repeat(2,1fr);
     }
-    .heading{/*smaller heading*/
+    .heading{
         font-size: 1.8rem;
     }
-    .content{/*smaller about me */
+    .content{
         font-size: 0.95rem;
     }
 }
 
-/*Now adding some effects */
+
 .shiny-text{
 
     margin-top: 20px;
@@ -350,7 +345,7 @@ nav a{
         background-position: 200% center;
     }
 }
-/*adding mettalic line on skills section*/
+
 
 .glare-card{
     position: relative;
@@ -382,4 +377,34 @@ nav a{
     left: 150%;
 }
 
-/**/
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    background-color: #bdbdbd;
+    color: #252525;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a i {
+    display: block;
+    color: #252525;
+}
+
+.social-icons a:hover {
+    background-color: #ffc107;
+    transform: translateY(-5px);
+    }
