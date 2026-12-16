@@ -8,18 +8,18 @@ body{
     background-color: #1e1e1e;
     font-family: sans-serif;
     color: #a0a0a0;
-    line-height: 1.6;/*distance between lines*/
+    line-height: 1.6;
 }
 .main-container{
     display: grid;
     max-width: 1200px;
-    grid-template-columns: 350px 1fr;/*for left container 350 baki bachega vo next vale ko*/
+    grid-template-columns: 350px 1fr;
     gap: 50px;
     padding-top: 40px;
-    margin: auto;/*jitna left mai space utna right mai,cause they are block elements*/
+    margin: auto;
     
 }
-.sidebar{/*this is for the left side */
+.sidebar{
     height: 90vh;
     background-color: #2a2a2a;
     border-radius: 16px;
